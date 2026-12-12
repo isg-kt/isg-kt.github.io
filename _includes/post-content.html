@@ -1,0 +1,30 @@
+<article class="post-page">
+  <header class="post-header">
+    <a class="back-link" href="{{ '/' | relative_url }}"> ← BACK TO ARCHIVE </a>
+
+    <div class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">
+        {{ page.date | date: "%d %B %Y" | upcase }}
+      </time>
+
+      {% for category in page.categories %}
+      <span class="article-category"> {{ category | upcase }} </span>
+      {% endfor %}
+    </div>
+
+    <h1>{{ page.title }}<span class="red-dot">.</span></h1>
+
+    {% if page.description %}
+    <p class="post-description">{{ page.description }}</p>
+    {% endif %}
+
+    <div class="post-divider"></div>
+  </header>
+
+  <div class="prose post-content">{{ include.content }}</div>
+
+  <footer class="post-footer">
+    <span>END OF TRANSMISSION</span>
+    <a href="{{ '/' | relative_url }}">RETURN TO ARCHIVE ↗</a>
+  </footer>
+</article>
