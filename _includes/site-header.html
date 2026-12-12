@@ -1,0 +1,25 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="brand-mark">I<span>.</span></span>
+      <span class="brand-name">ISG-KT</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <a href="{{ '/projects/' | relative_url }}">Projects</a>
+      <a href="{{ '/about/' | relative_url }}">About</a>
+      <a
+        href="https://github.com/{{ site.github_username }}"
+        target="_blank"
+        rel="noopener noreferrer"
+        >GitHub ↗</a
+      >
+    </nav>
+
+    <span class="header-status">
+      <span class="status-dot"></span>
+      ONLINE
+    </span>
+  </div>
+</header>
