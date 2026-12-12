@@ -1,0 +1,45 @@
+.site-footer {
+  border-top: 1px solid var(--border);
+  background: #070707;
+}
+
+.footer-inner {
+  max-width: 1120px;
+  margin: auto;
+  padding: 35px 30px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.footer-brand {
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+.footer-brand span {
+  color: var(--red);
+}
+
+.footer-inner p {
+  margin: 3px 0 0;
+  font-size: 12px;
+}
+
+.footer-right {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--dim);
+}
+
+.footer-right a,
+.footer-right a:visited {
+  color: var(--red);
+}
