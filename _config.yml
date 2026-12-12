@@ -1,13 +1,35 @@
 # ----------| General Settings |----------
-title: Isg-kt
-email: ismaelgmoreirakt@gmail.com
-description: This is my personal blog, where I write about technology in general.
+title: "Isg-kt"
+author: "Ismael"
+email: "ismaelgmoreirakt@gmail.com"
+description: >-
+  A personal technical journal exploring computer
+  science, systems engineering, programming and technology.
 baseurl: ""
 url: "https://isg-kt.github.io"
-github_username:  isg-kt
+github_username: "isg-kt"
+lang: "en"
 
 # ----------| Theme Settings |----------
 theme: minima
+markdown: kramdown
+highlighter: rouge
+permalink: /:title/
+show_excerpts: true
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+
+# ----------| Defaults |----------
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: default
+
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: page
