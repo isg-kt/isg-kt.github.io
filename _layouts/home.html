@@ -1,0 +1,116 @@
+---
+layout: default
+---
+
+<section class="hero">
+  <div class="hero-index">
+    <span>SYSTEMS & RESEARCH LOG</span>
+    <span>EST. 2026</span>
+  </div>
+
+  <div class="hero-content">
+    <span class="eyebrow">
+      <span class="red-slash">//</span>
+      COMPUTING / HARDWARE / LANGUAGES
+    </span>
+
+    <h1>Down to the <span class="hero-accent">metal.</span></h1>
+
+    <p class="hero-description">
+      Notes on low-level systems, custom languages, hardware quirks, and
+      whatever else I'm currently breaking.
+    </p>
+
+    <div class="hero-actions">
+      <a class="button-primary" href="#articles"> cat -vET <span>↘</span> </a>
+
+      <a class="button-secondary" href="{{ '/about/' | relative_url }}">
+        whoami
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-decoration" aria-hidden="true">
+    <span>01</span>
+    <span>///</span>
+    <span>∞</span>
+  </div>
+
+  <div class="hero-bottom">
+    <span>COMPILERS & SILICON</span>
+    <span>NO GUARDRAILS</span>
+  </div>
+</section>
+
+<section class="content-section" id="articles">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow"> <span class="red-slash">//</span> ARCHIVE </span>
+      <h2>Latest writings<span class="red-dot">.</span></h2>
+    </div>
+
+    <span class="section-count"> {{ site.posts | size }} ENTRIES </span>
+  </div>
+
+  <div class="article-list">
+    {% for post in site.posts %}
+
+    <article class="article-card">
+      <div class="article-number">
+        {{ forloop.index | prepend: '00' | slice: -2, 2 }}
+      </div>
+
+      <div class="article-body">
+        <div class="article-meta">
+          <time datetime="{{ post.date | date_to_xmlschema }}">
+            {{ post.date | date: "%d %b %Y" | upcase }}
+          </time>
+
+          {% for category in post.categories limit:2 %}
+          <span class="article-category"> {{ category | upcase }} </span>
+          {% endfor %}
+        </div>
+
+        <h3>
+          <a href="{{ post.url | relative_url }}"> {{ post.title }} </a>
+        </h3>
+
+        <p>
+          {{ post.excerpt | strip_html | normalize_whitespace | truncate: 180 }}
+        </p>
+      </div>
+
+      <a
+        class="article-arrow"
+        href="{{ post.url | relative_url }}"
+        aria-label="Read {{ post.title }}"
+      >
+        ↗
+      </a>
+    </article>
+
+    {% else %}
+
+    <div class="empty-state">
+      <span class="empty-symbol">∅</span>
+      <h3>Empty buffer.</h3>
+      <p>Nothing written yet. Check back later.</p>
+    </div>
+
+    {% endfor %}
+  </div>
+</section>
+
+<section class="manifesto">
+  <span class="eyebrow"> <span class="red-slash">//</span> THE APPROACH </span>
+
+  <h2>
+    Read the datasheet.<br />
+    <span>Not the marketing.</span>
+  </h2>
+
+  <p>
+    A scratchpad for memory subsystems, language design, electronics, and random
+    rabbit holes.
+  </p>
+</section>
