@@ -1,0 +1,84 @@
+.eyebrow {
+  display: block;
+
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: var(--muted);
+}
+
+.red-slash,
+.red-dot {
+  color: var(--red);
+}
+
+.red-slash {
+  margin-right: 5px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-main);
+  color: var(--text);
+  font-weight: 700;
+  letter-spacing: -1.5px;
+}
+
+h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.05;
+}
+
+h2 {
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.15;
+}
+
+h3 {
+  font-size: 21px;
+}
+
+p {
+  color: var(--muted);
+}
+
+.button-primary,
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+
+  min-height: 47px;
+  padding: 0 19px;
+
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+
+.button-primary,
+.button-primary:visited {
+  background: var(--red);
+  color: #222222;
+  clip-path: polygon(0 0, 100% 0, 100% 75%, 90% 100%, 0 100%);
+}
+
+.button-primary:hover {
+  background: #ff536a;
+  color: #090909;
+}
+
+.button-secondary,
+.button-secondary:visited {
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.button-secondary:hover {
+  border-color: var(--red);
+  color: var(--text);
+}
