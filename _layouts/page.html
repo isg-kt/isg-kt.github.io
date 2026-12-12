@@ -1,0 +1,19 @@
+---
+layout: default
+---
+
+<section class="document-page">
+  <div class="document-header">
+    <span class="eyebrow">
+      <span class="red-slash">//</span> ISG-KT / DOCUMENT
+    </span>
+
+    <h1>{{ page.title }}<span class="red-dot">.</span></h1>
+
+    {% if page.description %}
+    <p>{{ page.description }}</p>
+    {% endif %}
+  </div>
+
+  <div class="prose">{{ content }}</div>
+</section>
