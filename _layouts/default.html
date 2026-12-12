@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+  <head>
+    {% include head.html %}
+  </head>
+  <body>
+    <div class="site-shell">
+      {% include site-header.html %}
+
+      <main class="main-content">
+        {% if page.collection == "posts" %} {% include post-content.html
+        content=content %} {% else %} {{ content }} {% endif %}
+      </main>
+
+      {% include site-footer.html %}
+    </div>
+  </body>
+</html>
