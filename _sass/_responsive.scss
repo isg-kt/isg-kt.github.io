@@ -20,11 +20,20 @@
   }
 
   .site-nav {
+    position: static;
+    float: none;
+    top: auto;
+    right: auto;
     order: 3;
     width: 100%;
     justify-content: space-between;
     gap: 12px;
     padding-bottom: 5px;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    text-align: left;
+    line-height: normal;
   }
 
   .site-nav a {
