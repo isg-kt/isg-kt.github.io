@@ -5,3 +5,5 @@ _site/
 vendor/
 .sass-cache
 .jekyll-metadata
+.diff
+.log
