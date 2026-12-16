@@ -30,4 +30,15 @@
   src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js"
 ></script>
 <script defer src="{{ '/assets/math.js' | relative_url }}"></script>
+{% endif %} {% if page.charts %}
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/jsxgraph@1.14.4/distrib/jsxgraph.css"
+/>
+<script
+  defer
+  src="https://cdn.jsdelivr.net/npm/jsxgraph@1.14.4/distrib/jsxgraphcore.js"
+></script>
+<script defer src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<script defer src="{{ '/assets/charts.js' | relative_url }}"></script>
 {% endif %}
